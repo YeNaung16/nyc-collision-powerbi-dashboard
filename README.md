@@ -37,7 +37,7 @@ An executive briefing and interactive Power BI dashboard built from 383,283 New 
 
 ## Data
 
-- **Source:** NYC motor vehicle collision data. *(Add the exact source and link here, for example NYC Open Data, and the licence terms.)*
+- **Source:** NYC motor vehicle collision data. *(https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95/about_data)*
 - **Fields used:** collision ID, timestamp, borough, street names, total casualties, primary cause, primary vehicle, and derived year, month, hour and day of week.
 - The raw CSV is not included because of its size. The data is already imported into the `.pbix` file.
 
