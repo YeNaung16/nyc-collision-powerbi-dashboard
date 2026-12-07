@@ -3,7 +3,7 @@
 
 An executive briefing and interactive Power BI dashboard built from 383,283 New York City collision records (2 January 2022 to 18 May 2026). It is designed for a city leadership audience and answers three questions: **is road safety improving, when and where is the risk highest, and what should be done about it?**
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Key findings
 
@@ -62,4 +62,4 @@ An executive briefing and interactive Power BI dashboard built from 383,283 New 
 
 ## Author
 
-**Ye Naung** · [LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/YeNaung16)
+**Ye Naung** · [LinkedIn](https://www.linkedin.com/ye-naung-khant/) · [GitHub](https://github.com/YeNaung16)
