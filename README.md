@@ -19,7 +19,7 @@ An executive briefing and interactive Power BI dashboard built from 383,283 New 
 | File | Description |
 |---|---|
 | `NYC_Collision_Mayor_Briefing_v2.pbix` | The Power BI report (2 pages) |
-| `NYC_Collision_Executive_Briefing.docx` | A 4-page written executive briefing with charts and recommended actions |
+| `NYC_Collision_Executive_Briefing.pdf` | A 4-page written executive briefing with charts and recommended actions |
 | `dashboard.png` | Screenshot of the main dashboard page |
 
 ## Dashboard pages
